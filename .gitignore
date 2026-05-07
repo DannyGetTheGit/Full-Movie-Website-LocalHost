@@ -1,0 +1,36 @@
+# ─── Backend (Java / Maven / Spring) ─────────────────────────────────────────
+backend/target/
+backend/.mvn/wrapper/
+backend/*.iml
+backend/.idea/
+backend/.vscode/
+backend/HELP.md
+backend/mvnw
+backend/mvnw.cmd
+
+# ─── Frontend (Node / Vite) ──────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/*.log
+frontend/.vite/
+
+# ─── Editors / OS ────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# ─── Project-local leftovers (not part of the MVP) ──────────────────────────
+DataStructuresProject.rar
+MovieFinder.sql
+Values.sql
+SQL java code.txt
+
+# ─── Logs / runtime ──────────────────────────────────────────────────────────
+*.log
+*.pid
